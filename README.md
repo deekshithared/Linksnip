@@ -41,4 +41,8 @@ Deployment link will be added after hosting.
 ## Developer
 Deekshitha
 
-SkillMe AWS Cloud Internship - Week 1
+SkillMe AWS Cloud Internship - Week 1## Live Website
+
+[Click here to open LinkSnip](https://deekshithared.github.io/Linksnip/)
+
+Hosting: GitHub Pages (Frontend Demo)
