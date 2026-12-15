@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>LinkSnip | URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🔗 LinkSnip.</div>
+        <span class="tag">AWS Cloud Project</span>
+    </nav>
+
+    <main>
+        <div class="badge">WEEK 01 • SERVERLESS PROJECT</div>
+
+        <h1>Short links.<br>
+            <span>Big possibilities.</span>
+        </h1>
+
+        <p>Transform lengthy URLs into clean,
+           simple and shareable links.</p>
+
+        <div class="card">
+            <form id="shortenForm">
+                <label for="longUrl">Enter your long URL</label>
+
+                <input type="url" id="longUrl"
+                    placeholder="https://example.com/long-url"
+                    required>
+
+                <button type="submit">Shorten URL →</button>
+            </form>
+
+            <div id="result" hidden>
+                <p>Your demo short link</p>
+                <input id="shortUrl" readonly>
+                <button id="copyBtn">Copy Link</button>
+            </div>
+
+            <p id="message" role="status"></p>
+        </div>
+
+        <div class="features">
+            <div>⚡ Fast Interface</div>
+            <div>🛡️ Secure Design</div>
+            <div>☁️ Cloud Hosted</div>
+        </div>
+
+        <p class="note">
+            Frontend demo — backend coming in Week 2.
+        </p>
+    </main>
+
+    <footer>
+        Developed by Sushanth | SkillMe AWS Internship
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
