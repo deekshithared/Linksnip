@@ -40,7 +40,9 @@ Deployment link will be added after hosting.
 
 ## Developer
 Deekshitha
+## Project Screenshot
 
+![LinkSnip Website](screenshot.png)
 SkillMe AWS Cloud Internship - Week 1## Live Website
 
 [Click here to open LinkSnip](https://deekshithared.github.io/Linksnip/)
