@@ -43,4 +43,3 @@ Deekshitha
 ## Project Screenshot
 
 ![LinkSnip Website](screenshot.png)
-
